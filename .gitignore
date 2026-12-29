@@ -1,0 +1,14 @@
+node_modules/
+coverage/
+data/*.sqlite
+data/*.sqlite-*
+.claude/
+.cursorrules
+.grill.json
+.pi/
+.trace-iter
+.trae/
+AGENTS.md
+CLAUDE.md
+docs/trace/
+-
