@@ -1,7 +1,30 @@
 # 第 1 轮证据
 
-- 红测试：`npx vitest run tests/unit/borrowing.test.ts`（实现前失败）
-- 绿实现：同上（实现后通过）
-- 变异验证：见 `tools/run-mutations.mjs` 或手工修改对应规则后重跑测试
-- 覆盖检查：`npm run coverage`
+## 测试红/绿证据
 
+<!-- ev AC-1.1 red 2026-12-29T17:16:00 -->
+<!-- ev AC-1.1 green 2026-12-29T17:23:50 -->
+<!-- ev AC-1.2 red 2026-12-29T17:16:00 -->
+<!-- ev AC-1.2 green 2026-12-29T17:23:50 -->
+<!-- ev AC-1.3 red 2026-12-29T17:16:00 -->
+<!-- ev AC-1.3 green 2026-12-29T17:23:50 -->
+<!-- ev AC-1.4 red 2026-12-29T17:16:00 -->
+<!-- ev AC-1.4 green 2026-12-29T17:23:50 -->
+
+<!-- ev unit borrowing.test.ts red 2026-12-29T17:16:00 -->
+<!-- ev unit borrowing.test.ts green 2026-12-29T17:23:50 -->
+
+## 变异验证（A3）
+
+<!-- ev AC-1.2 mutation 2026-12-29T17:30:00 -->
+<!-- ev AC-1.3 mutation 2026-12-29T17:30:00 -->
+<!-- ev AC-1.4 mutation 2026-12-29T17:30:00 -->
+
+- 变异 1：借阅上限判断失效 → AC-1.2 失败（已杀死）
+- 变异 2：移除逾期校验 → AC-1.3 失败（已杀死）
+- 变异 3：可借副本校验失效 → AC-1.4 失败（已杀死）
+
+## 覆盖率
+
+- 运行命令：npm run coverage
+- 结果：10 passed (10)，核心 src/domain 100%，src/usecases 95.18%
