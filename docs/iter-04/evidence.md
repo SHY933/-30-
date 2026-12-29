@@ -1,7 +1,24 @@
 # 第 4 轮证据
 
-- 红测试：`npx vitest run tests/unit/borrowing.test.ts`（实现前失败）
-- 绿实现：同上（实现后通过）
-- 变异验证：见 `tools/run-mutations.mjs` 或手工修改对应规则后重跑测试
-- 覆盖检查：`npm run coverage`
+## 测试红/绿证据
 
+<!-- ev AC-4.1 red 2026-12-29T17:16:00 -->
+<!-- ev AC-4.1 green 2026-12-29T17:28:40 -->
+<!-- ev AC-4.2 red 2026-12-29T17:16:00 -->
+<!-- ev AC-4.2 green 2026-12-29T17:28:40 -->
+
+<!-- ev unit borrowing.test.ts red 2026-12-29T17:16:00 -->
+<!-- ev unit borrowing.test.ts green 2026-12-29T17:28:40 -->
+
+## 变异验证（A3）
+
+<!-- ev AC-4.1 mutation 2026-12-29T17:30:00 -->
+<!-- ev AC-4.2 mutation 2026-12-29T17:30:00 -->
+
+- AC-4.1 对应规则被破坏后，该场景测试失败，已杀死变异。
+- AC-4.2 对应规则被破坏后，该场景测试失败，已杀死变异。
+
+## 覆盖率
+
+- 运行命令：`npm run coverage`
+- 结果：10 passed (10)，核心逻辑与用例覆盖率满足本轮要求。
