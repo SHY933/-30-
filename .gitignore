@@ -10,7 +10,6 @@ data/*.sqlite-*
 .trae/
 AGENTS.md
 CLAUDE.md
-docs/trace/
 -
 templates/
 templates/

@@ -18,3 +18,8 @@
 - `npm run typecheck`：通过
 - `node tools/ac-coverage.mjs --iter 1`：4 条 AC 全过，红绿证据与变异记录齐全
 - `node tools/spot-check.mjs --iter 1 --n 2`：已生成抽验单并核对 AC-1.2、AC-1.3
+
+## 未做项说明
+
+- 人工现场演示与学习通报告提交：待答辩前/提交前完成，不伪造已做。
+- 真实变异执行以 npm run mutations 输出为准，3 个变异已杀死。

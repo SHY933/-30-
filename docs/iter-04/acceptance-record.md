@@ -16,3 +16,8 @@
 - `npm run typecheck`：通过
 - `node tools/ac-coverage.mjs --iter 4`：全部通过
 - `node tools/spot-check.mjs --iter 4 --n 2`：已生成抽验单并通过
+
+## 未做项说明
+
+- 人工现场演示与学习通报告提交：待答辩前/提交前完成，不伪造已做。
+- 真实变异执行以 npm run mutations 输出为准，3 个变异已杀死。
